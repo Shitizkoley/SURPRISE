@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff5c8a">
+  <title>Daily Surprise 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-hearts" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">💗 Daily Surprise</div>
+      <button class="icon-btn" id="musicBtn" title="Toggle music" aria-label="Toggle music">🔇</button>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow" id="dateLabel">TODAY'S SURPRISE</p>
+      <h1>Hi, <span id="herName">Sunshine</span> ✨</h1>
+      <p class="subtitle">A tiny surprise is waiting for you today.</p>
+
+      <div class="progress-card">
+        <div class="progress-info">
+          <span id="dayText">Day 1 of 30</span>
+          <span id="daysLeft">29 left</span>
+        </div>
+        <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+      </div>
+    </section>
+
+    <section class="gift-area" id="giftArea">
+      <div class="gift-card">
+        <div class="sparkles">✦ ✧ ✦</div>
+        <div class="gift-box" id="giftBox" role="button" tabindex="0" aria-label="Open today's surprise">
+          <div class="lid"></div>
+          <div class="box-body"></div>
+          <div class="ribbon-v"></div>
+          <div class="ribbon-h"></div>
+          <div class="bow">🎀</div>
+        </div>
+        <h2>Today's little surprise</h2>
+        <p>Tap the gift to open it.</p>
+        <button class="primary-btn" id="openBtn">🎁 Open Surprise</button>
+      </div>
+    </section>
+
+    <section class="surprise hidden" id="surprisePanel">
+      <div class="surprise-card">
+        <div class="badge" id="surpriseType">MESSAGE</div>
+        <h2 id="surpriseTitle"></h2>
+        <div id="surpriseContent"></div>
+        <button class="secondary-btn" id="closeBtn">Close</button>
+      </div>
+    </section>
+
+    <section class="calendar-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR SURPRISE JOURNEY</p>
+          <h2>30 little moments</h2>
+        </div>
+        <span class="lock-note">🔒 Future days stay locked</span>
+      </div>
+      <div class="calendar" id="calendar"></div>
+    </section>
+
+    <footer>
+      Made with ✨ for someone special
+    </footer>
+  </main>
+
+  <audio id="bgMusic" loop preload="none">
+    <!-- Add your own royalty-free MP3 as music.mp3 in this folder if desired. -->
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

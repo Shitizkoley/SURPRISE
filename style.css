@@ -1,0 +1,87 @@
+:root{
+  --pink:#ff5c8a;
+  --pink-dark:#e74473;
+  --rose:#ffedf3;
+  --ink:#2b2030;
+  --muted:#806f7b;
+  --white:#fff;
+  --shadow:0 20px 60px rgba(73,34,55,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; min-height:100vh; color:var(--ink);
+  font-family:"DM Sans",sans-serif;
+  background:
+    radial-gradient(circle at 10% 10%, #fff0f6 0 18%, transparent 40%),
+    radial-gradient(circle at 90% 20%, #ffe5ee 0 12%, transparent 35%),
+    linear-gradient(135deg,#fffafd,#fff1f6);
+  overflow-x:hidden;
+}
+.background-hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.float-heart{position:absolute;bottom:-40px;opacity:.18;animation:floatUp linear forwards;font-size:20px}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.app-shell{position:relative;z-index:1;width:min(980px,92%);margin:auto;padding:22px 0 40px}
+.topbar{display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:700;font-size:18px}
+.icon-btn{border:0;background:#fff;border-radius:50%;width:42px;height:42px;box-shadow:0 8px 25px #7b415a18;cursor:pointer;font-size:18px}
+.hero{text-align:center;padding:58px 0 22px}
+.eyebrow{letter-spacing:.16em;font-size:11px;font-weight:700;color:var(--pink);margin:0 0 9px}
+h1,h2{font-family:"Playfair Display",serif;margin:0}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.02}
+.subtitle{color:var(--muted);font-size:16px}
+.progress-card{width:min(520px,100%);margin:26px auto 0;background:#fff;padding:15px 17px;border-radius:18px;box-shadow:0 10px 35px rgba(72,30,51,.07)}
+.progress-info{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:9px}
+.progress-track{height:8px;background:#f7e2e9;border-radius:20px;overflow:hidden}
+.progress-bar{height:100%;width:3.33%;background:linear-gradient(90deg,var(--pink),#ff9db8);border-radius:20px;transition:width .6s}
+.gift-area{display:flex;justify-content:center;padding:20px 0 60px}
+.gift-card{width:min(560px,100%);text-align:center;background:rgba(255,255,255,.86);border:1px solid #fff;border-radius:32px;padding:42px 25px 35px;box-shadow:var(--shadow);backdrop-filter:blur(8px)}
+.sparkles{color:#ff9ab6;letter-spacing:18px;margin-bottom:5px}
+.gift-box{position:relative;width:180px;height:160px;margin:10px auto 22px;cursor:pointer;transition:transform .25s}
+.gift-box:hover{transform:translateY(-7px) rotate(-1deg)}
+.box-body{position:absolute;left:20px;right:20px;bottom:8px;height:100px;background:linear-gradient(135deg,#ff759b,#f24c7c);border-radius:5px 5px 14px 14px;box-shadow:0 18px 25px #b83a5a30}
+.lid{position:absolute;left:13px;right:13px;top:35px;height:38px;background:linear-gradient(135deg,#ff9bb7,#f65c88);border-radius:8px;z-index:2;box-shadow:0 7px 10px #b83a5a25}
+.ribbon-v{position:absolute;z-index:3;left:78px;top:35px;width:25px;height:108px;background:#ffd1dd}
+.ribbon-h{position:absolute;z-index:4;left:20px;right:20px;top:66px;height:18px;background:#ffd1dd}
+.bow{position:absolute;z-index:5;top:4px;left:69px;font-size:40px;filter:drop-shadow(0 4px 4px #8d284655)}
+.gift-card h2{font-size:30px}
+.gift-card p{color:var(--muted);margin:8px 0 20px}
+.primary-btn,.secondary-btn{border:0;border-radius:14px;padding:13px 21px;font:inherit;font-weight:700;cursor:pointer;transition:.2s}
+.primary-btn{color:#fff;background:linear-gradient(135deg,var(--pink),#ff7fa3);box-shadow:0 10px 25px #ff5c8a40}
+.primary-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px #ff5c8a50}
+.secondary-btn{background:#fff0f5;color:var(--pink-dark)}
+.surprise{display:flex;justify-content:center;margin:-15px 0 55px}
+.hidden{display:none!important}
+.surprise-card{width:min(650px,100%);background:#fff;border-radius:28px;padding:34px;box-shadow:var(--shadow);text-align:center;animation:pop .45s ease}
+@keyframes pop{0%{transform:scale(.88);opacity:0}100%{transform:scale(1);opacity:1}}
+.badge{display:inline-block;background:#ffe6ee;color:var(--pink-dark);padding:7px 11px;border-radius:99px;font-size:10px;font-weight:800;letter-spacing:.12em}
+.surprise-card h2{font-size:35px;margin:15px 0}
+.message{font-size:20px;line-height:1.7;color:#594653}
+.quote{font-family:"Playfair Display",serif;font-size:27px;line-height:1.45}
+.photo-placeholder{border-radius:20px;background:linear-gradient(135deg,#ffe0ea,#fff7fa);padding:42px 15px;font-size:70px;margin:20px 0}
+.question{font-size:18px;font-weight:700;margin:20px 0 14px}
+.options{display:grid;gap:10px}
+.option{border:1px solid #f2d9e2;background:#fff7fa;padding:12px;border-radius:12px;cursor:pointer;font:inherit}
+.option:hover{border-color:var(--pink);background:#fff0f5}
+.result{margin:16px 0;padding:12px;border-radius:12px;background:#fdf0f5;color:#7b3b56}
+.calendar-section{padding:10px 0 35px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:18px}
+.section-heading h2{font-size:31px}
+.lock-note{font-size:12px;color:var(--muted)}
+.calendar{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.day{
+  min-height:75px;border:1px solid #f3dce5;background:#fff;border-radius:16px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  box-shadow:0 5px 18px rgba(71,35,51,.04)
+}
+.day .num{font-weight:800}
+.day .icon{font-size:18px}
+.day.locked{background:#f7f1f4;color:#aa9aa2}
+.day.today{border:2px solid var(--pink);box-shadow:0 8px 22px #ff5c8a25}
+.day.opened{background:#fff0f5}
+.day button{border:0;background:transparent;cursor:pointer;color:inherit;font:inherit}
+footer{text-align:center;color:#a18e98;font-size:12px;padding-top:25px}
+.confetti{position:fixed;z-index:20;top:-15px;font-size:20px;pointer-events:none;animation:confettiFall 1.5s ease-out forwards}
+@keyframes confettiFall{to{transform:translate(var(--x),105vh) rotate(600deg);opacity:0}}
+@media(max-width:700px){.calendar{grid-template-columns:repeat(5,1fr)}.section-heading{align-items:start;flex-direction:column}.lock-note{display:block}.hero{padding-top:45px}}
+@media(max-width:480px){.calendar{grid-template-columns:repeat(3,1fr)}.gift-card{padding:32px 17px}.surprise-card{padding:25px 18px}.quote{font-size:23px}}
